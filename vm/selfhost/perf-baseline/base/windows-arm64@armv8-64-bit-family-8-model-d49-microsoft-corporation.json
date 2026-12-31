@@ -20,7 +20,7 @@
   "all": {
    "memory": 0.119,
    "runs": 7,
-   "time": 0.985
+   "time": 0.647
   }
  },
  "hello": {
@@ -51,7 +51,7 @@
   "all": {
    "memory": 0.064,
    "runs": 7,
-   "time": 0.72
+   "time": 0.593
   }
  },
  "objectAllocation": {
